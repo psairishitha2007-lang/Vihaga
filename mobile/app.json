@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "VIHAGA",
+    "slug": "vihaga",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "splash": { "backgroundColor": "#050816" },
+    "ios": { "supportsTablet": true, "bundleIdentifier": "com.vihaga.travel" },
+    "android": { "package": "com.vihaga.travel", "adaptiveIcon": { "backgroundColor": "#050816" } },
+    "plugins": ["@stripe/stripe-react-native"]
+  }
+}
