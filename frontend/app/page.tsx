@@ -84,7 +84,7 @@ export default function Home() {
               <span className="grid size-9 place-items-center rounded-full bg-emerald-400/10 text-emerald-300"><Globe2 size={17} /></span><span><span className="block text-xs font-medium">A little more personal</span><span className="mt-1 block text-[10px] text-white/45">Journeys made around you</span></span>
             </div>
           </motion.div>
-          <div id="search" className="z-20 -mb-24 lg:col-span-2 lg:-mt-[75px] lg:-mb-[93px]"><FlightSearchForm /></div>
+          <div id="search" className="z-20 lg:col-span-2 lg:-mt-[75px]"><FlightSearchForm /></div>
         </div>
         <a href="#destinations" className="absolute bottom-28 left-1/2 hidden -translate-x-1/2 flex-col items-center gap-2 text-[9px] uppercase tracking-[.2em] text-white/40 lg:flex">Discover more <ArrowDown size={13} /></a>
       </section>
